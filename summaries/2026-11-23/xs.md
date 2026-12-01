@@ -1,0 +1,1 @@
+107 messages, 15 contributors. Mochi model positioned near GPT-5.2 on elie's pretraining index; 4-bit training explored for GB200s; eval policy overhaul broadening to factuality, harder reasoning, and science benchmarks; SFT pretraining replay sweep underway.

@@ -1,0 +1,14 @@
+- **Mochi Benchmarking & Pretraining Index** — Mochi placed on elie's pretraining index, estimated ~on par with GPT-5.2; dlwh cautions mid-run checkpoints aren't great proxies for final models
+- **Eval Policy Overhaul** — chris mcconnell proposes broadening evals to factuality (SimpleQA), harder reasoning (IMO/ProofBench), and science domains
+- **4-Bit Training on GB200s** — geohot flags end-to-end 4-bit training paper; birger confirms NVFP4 should work on Marin's Blackwell chips
+- **SFT Pretraining Replay Sweep** — karansag sweeping 0–60% pretraining replay share for Mochi/Snowball SFT
+- **Multi-Token Prediction Drafter** — Russell Power integrates dspark drafter PR, tweaks KV cache; suggests Mochi SFT drafter as next step
+- **Data Mixing & Topic Clusters** — fraserb asks about per-document topic cluster exports; dlwh says it's being worked on; new online data selection method shared
+- **Data Curation Tools & Datasets** — birger shares math RL environment dataset and a HuggingFace metadataset search skill via vector DB
+- **Marin for Science** — Tim O'Donnell reviews MedChemBench (tasks not public) and finds SciRecipe benchmark unusable; regular meeting held
+- **Code Reviews & PRs** — AbstentionBench eval PR opened; verifyit JSON mode PR awaiting review; Iris bug fix PR needs eyes
+- **Uncheatable Eval Contamination** — yurusankyo flags Sep 2025 uncheatable snapshot may be contaminated for Snowball and Mochi
+- **RL Hyperparameter Scaling** — Alex asks about scaling LR/HPs for post-training (GRPO/REINFORCE); no known resources found
+- **Post-Training Data Commons** — Benjamin Feuer announces atlas.oa.dev with 300+ RL sources and provenance metadata
+- **Community Growth & Introductions** — 38 new members joined; notable intros from geohot, wakamex, Banando, and others
+- **News & Research** — GPT-4 estimated at only 1e25 FLOPs; scaling laws extrapolating 300×; automation adapter envs dataset shared
