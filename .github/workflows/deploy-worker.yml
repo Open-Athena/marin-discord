@@ -11,8 +11,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: Open-Athena/discord-agent/actions/deploy-worker@marin
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: Open-Athena/discord-agent/actions/deploy-worker@38e21164daaed43224fb7060b01a495db7ee2789 # marin
         with:
           ref: marin
           cloudflare_token: ${{ secrets.CLOUDFLARE_TOKEN }}
