@@ -172,9 +172,22 @@ jobs:
           print(f"slack={s}")
           PYEOF
 
+      # Anthropic auth via workload identity federation: exchange the runner's
+      # OIDC JWT (one-time-use) for a short-lived API token. The anthropic SDK
+      # does the exchange itself from the ANTHROPIC_* env below — no static
+      # ANTHROPIC_API_KEY secret (and none may be set: it overrides federation).
+      - name: Fetch GitHub OIDC token for Anthropic
+        run: |
+          curl -sSf -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" \
+            | jq -r .value > "$RUNNER_TEMP/anthropic-oidc-jwt"
+
       - name: Generate summary (if not already present)
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_FEDERATION_RULE_ID: fdrl_01EwtgHyhrthreRh9KmGffGR
+          ANTHROPIC_ORGANIZATION_ID: 2cfafd94-93cf-4b2d-ba56-a658452329d5
+          ANTHROPIC_SERVICE_ACCOUNT_ID: svac_016X3hefQaaPkxNAtENzzuQp
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/anthropic-oidc-jwt
           DISCORD_GUILD: ${{ vars.DISCORD_GUILD }}
           VIEWER_BASE: https://marin-discord.pages.dev
         run: |
