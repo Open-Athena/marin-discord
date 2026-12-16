@@ -1,0 +1,10 @@
+- **Belay Platform & Architecture Experiments** — Larry and Daniel Monroe discussed UI improvements, n-gram/bigram tradeoffs, and gated norm removal; Xiaoyuan Wang contributed a memory-saving row-sharded patch for bigram gradients
+- **General Announcements & Community** — Final Marin meeting of the year featured @romain's RL infra talk; dlwh highlighted MarinFold blog post and SF community event recording
+- **New Members** — 30+ people joined the server; notable intros from ML infra, computational linguistics, and PhD researchers
+- **MarinFold** — Blog post published; musa's calibration analysis showed model uncertainty is calibrated across proteins but not within individual proteins (PR #399)
+- **SFT Experiments** — Ricardo Olmedo's 6B-token LoRA outperformed 320B-token full SFT; karansag found higher LRs on expert banks improve evals; dml shared SFT loss vs eval meta-visualization
+- **Marin for Science** — musa iterated on RDKit chemistry RL tasks finding good difficulty bands; Tim O'Donnell announced last science meeting of the year on eval best practices
+- **OpenThoughts & RL Research** — Bilibird flagged Anthropic pretraining misalignment report; dlwh noted it for data filtering; RadixArk and Inkling model releases shared
+- **Reinforcement Learning** — dlwh shared nanbeige RLHF hallucination fix paper; Benjamin Feuer tested loop detection distilled into small Qwen models with promising results
+- **Inference Optimization** — dlwh used Codex to cut Mochi vllm rollout makespan from 17m41s to 3m50s on a 64-GB200 rack, a 78% reduction
+- **Code Review & Misc** — Larry merged a deprecated token cleanup; Charles Weill's PR merged after eval review; long-context and ideas channels saw light activity

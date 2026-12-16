@@ -1,0 +1,1 @@
+119 messages from 15 contributors. MarinFold blog post launched, Mochi inference makespan cut 78%, Belay gets community feedback on UI/n-gram experiments, final Marin meeting of the year featured RL infra talk, and 30+ new members joined.
