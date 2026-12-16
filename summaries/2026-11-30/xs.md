@@ -1,0 +1,1 @@
+128 messages, 15 contributors. Atlantic-CC 17.1T token pretraining dataset released; Mochi SFT eval results show competitive knowledge scores but weak long-context; MoE expert routing to Adam yields +23-25pp SFT gain; 70% RL decode throughput boost merged.

@@ -1,0 +1,8 @@
+- **Atlantic-CC Dataset Release** — Michael Ryan released a 17.1T token open pretraining corpus from Common Crawl, with community interest in multilingual extensions
+- **Mochi SFT Evals & Long-Context** — Mochi SFT competitive on knowledge benchmarks but long-context retrieval is weak; team investigating data-first fixes
+- **SFT Optimizer Discovery** — Routing MoE expert banks to Adam instead of Muon-H gives +23-25pp on Micro210; long-context replay data quality-filtered
+- **RL Infrastructure & Loop Detection** — 70% Mochi RL decode throughput boost via config change; loop detection judge deployed for rambling outputs
+- **Architecture & Belay Updates** — Optimizer updates landed in Belay; self-cancel via thumbs-down added; plan to stress-test before hero runs
+- **Pretraining Design & Scaling Laws** — Discussion of pretraining decisions for RL readiness; Delphi scaling law methodology Q&A
+- **Step5 & Coding Agent Harnesses** — Step5 pretrained model released at 44.1% TB4.1; discussion of harness diversity for coding benchmarks
+- **News & Research** — TeleAI pretraining livestream; Anthropic capability pacing paper; speculation on OpenAI's flat pretrain loss architecture story
