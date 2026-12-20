@@ -50,10 +50,19 @@ Executed: GH secrets (`CLOUDFLARE_TOKEN` → OA token `d06ed379…`, new R2 keys
 
 Known behavior: each full reimport drops ~298 messages that only the CFW captures (threads invisible to `archive.py` — see the thread-discovery gap), and the next `*/2` tick re-adds them. Fixing `archive.py` thread enumeration closes this.
 
-### 3. Teardown (after a soak period, e.g. a week) — PENDING
+### 3. Teardown (after a soak period, e.g. a week) — DONE 2026-12-20
 
 - Delete personal-account worker (stops its cron double-writing Discord fetches — harmless but wasteful), D1 database, R2 bucket.
 - Remove any local `.envrc` reliance on the personal `CLOUDFLARE_TOKEN` for this project.
+
+Executed via the dashboard (ryan@runsascoded.com session), since every local CF token was found revoked by the Dec 7–11 rotation pass:
+
+- Worker `marin-discord-api`: already gone ("Failed to find Worker"; workers.dev URL returns the same 1042 as a nonexistent name). Deleted at some point after Sep 25; not by this session.
+- R2 bucket `marin-discord`: held one stale `archive.db` (20.16 MB, Jul 30, pre-cutover). Nothing at HEAD references its public URL (`pub-5b49496c…r2.dev`; the `/archive.db` redirect points at the OA bucket since `77070da`). Object and bucket deleted.
+- D1 `marin-discord` (`8ca54637-…`): zero queries in the prior 24h; deleted (by Ryan in the dashboard).
+- Post-teardown checks: OA D1 live (`/api/meta` `latest_sync` ok, `cfw` tick within the minute); marinmirror's Discord source synced ok at 16:02Z, after the bucket deletion, and its recorded ETag matches the archive served by OA R2, `pages.dev/archive.db`, and public S3 (the old `pub-5b49…r2.dev` now 401s). README API link updated to the OA worker.
+- Credentials: no marin-discord user, account, or R2 API tokens remain in the personal account. Removed the dead `RW_CLOUDFLARE_API_TOKEN` and pre-cutover `CF_MARIN_DISCORD_GHA_{TOKEN,ACCESS_KEY_ID,SECRET_ACCESS_KEY}` lines from the project `.envrc` (all verified invalid first).
+- Not part of teardown: the OA-scoped `CLOUDFLARE_API_TOKEN` in `.envrc` is also invalid (rotated); CI is unaffected (uses the GH secret rotated 2026-12-07). Local OA ops (`tmp/oa-*.sh`, `tmp/domain-status.sh`) need a fresh token.
 
 ## Rollback
 

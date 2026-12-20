@@ -36,8 +36,8 @@ cd api && ~/c/oa/discord-agent/api/d1-sync.py --remote
 ## Deployment
 
 - **Viewer**: https://marin-discord.pages.dev/
-- **API**: https://marin-discord-api.ryan-0dc.workers.dev/
-- **D1**: `marin-discord` (13MB, 24.4k messages, FTS5 indexed)
+- **API**: https://marin-discord-api.open-athena.workers.dev/
+- **D1**: `marin-discord` (Open Athena CF account; FTS5 indexed)
 - **S3**: `s3://openathena/marin-discord/.dvc/cache/`
 
 [discord-agent]: https://github.com/Open-Athena/discord-agent
