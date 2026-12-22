@@ -1,0 +1,1 @@
+91 messages from 15 contributors this week. Big Mochi RL run launched, SFT bundles tested on Mochi 535B, Lean SFT yields ~4x improvement on compiler-interactive proofs, evals call for collaboration issued, and 44 new members joined.

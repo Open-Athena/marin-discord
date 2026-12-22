@@ -1,0 +1,7 @@
+- **Big Mochi RL & Mechanical Analysis** — First large RL run launched; Larry shared analysis of Mochi base model's mechanical deficiencies to guide future improvements
+- **SFT Bundles & Lean Training** — SFT data cleanups had minimal eval impact; targeted Lean SFT made Snowball ~4x better at compiler-interactive proofs
+- **Evals Call for Collaboration** — chris mcconnell called for better instruction-following evals, factuality suites, and AI-for-AI-development benchmarks
+- **Speculative Decoding & Code Review** — Atula Tejaswi published DSpark drafter blog post; multiple PRs submitted for Harbor, RL infra, and AuXSpec-Proofs
+- **Marin for Science & Belay** — Last MfS meeting of 2026 held with evals talk; Belay temporarily pulled down after an incident
+- **Community Growth & Introductions** — 44 new members joined; notable intros from ByteDance, Axiom Math, Université Laval, and Impossible AI
+- **News & Research** — FM-Pochi-32B achieves IMO medal level, Reflection AI pretraining blog shared, Musk's looped model training curve posted, Anthropic safeguards discussion
