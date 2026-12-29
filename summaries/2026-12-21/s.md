@@ -1,0 +1,12 @@
+- **Year-End Reflections & 2027 Roadmap** — Percy Liang and a blog post outline Marin's 2026 wins (Mochi MoE pretraining) and ambitious 2027 plans including multimodal pretraining
+- **MTP Drafter Speedups** — Atula Tejaswi's scaled-up drafter experiments hit 2x throughput on SPEEDBench (2,541 tok/s) after 10h of training
+- **Mochi Evals Published** — chris mcconnell shared eval results showing Mochi is competitive with ~Spring 2026 models but needs agentic eval work
+- **SFT Scaling Laws** — Benjamin Feuer showed small-data SFT experiments can predict large-data SFT outcomes, a step toward post-training scaling laws
+- **Math & Formal Reasoning** — Robert :) reported 62.9% on miniF2F with Lean on Snowball; Bilibird noted informal reasoning can help formal tasks too
+- **Marin for Science** — Tim O'Donnell announced 2027 growth plans; Allen contributed 100 applied-math/physics eval tasks; meetings resume Jan 13
+- **Data Curation & Programming Languages** — Benjamin Feuer called for post-training data in 25 programming languages; agent trace dataset and data links shared
+- **Data Embeddings** — enjalot embedded atlantic-cc up to 1B slices with jina v5 nano clustering on HuggingFace
+- **Scaling Laws & INTELLECT-5-mini** — Discussion of Prime Intellect's auto-pretrained 87BA4B MoE and potential compute-efficiency breakthroughs
+- **Tokenizer Exploration** — Jeff H shared an Astra-generated analysis of H-Net and Implicit Neural Tokenizers for Marin
+- **New Members & Community Growth** — 16 new welcome-room joins and 6 introductions from students and researchers across Stanford, Berkeley, UMich, and more
+- **News & Research** — Papers and releases shared including INTELLECT-5-mini, LLM-JP-4, counterfactual RL environments, and ultra-small models
